@@ -1,33 +1,33 @@
 # typed: false
 # frozen_string_literal: true
 
-# Template: the release workflow fills in 0.1.0-alpha.7, https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.7, Topo, Describe your software in plain text; get diagrams and documents and the __SHA_*__ values
+# Template: the release workflow fills in 0.1.0-alpha.8, https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.8, Topo, Describe your software in plain text; get diagrams and documents and the __SHA_*__ values
 # and commits the result to Formula/topo.rb in gautampachnanda101/homebrew-tap.
 class Topo < Formula
   desc "Describe your software in plain text; get diagrams and documents"
   homepage "https://gautampachnanda101.github.io/topologue/"
-  version "0.1.0-alpha.7"
+  version "0.1.0-alpha.8"
   license "BUSL-1.1"
 
   on_macos do
     on_intel do
-      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.7/topo_Darwin_x86_64.tar.gz"
-      sha256 "0dd662522ce0be45338007240116f0924c3887f3e6f89e3c4f09a272e6be0926"
+      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.8/topo_Darwin_x86_64.tar.gz"
+      sha256 "1d907897f643de45e87527c5197065725d8ba20c78968239c59b1a02cbd305fa"
     end
     on_arm do
-      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.7/topo_Darwin_arm64.tar.gz"
-      sha256 "17ee56348c317a4c5a9a11248b972a60f63b1ca5ad2c9cd64062c94d3cdb5a01"
+      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.8/topo_Darwin_arm64.tar.gz"
+      sha256 "e61b7e2d06f13454425df1fc4c3d17b2fdfbf451fedf1e918962d180a949636d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.7/topo_Linux_x86_64.tar.gz"
-      sha256 "61930e31e48e0b2fec13ba635e0bccfed5f95450b9358524aa6fe35b323cfb81"
+      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.8/topo_Linux_x86_64.tar.gz"
+      sha256 "8731e83a8f6c3390a716ba1f7af49233c40ffc1c97adadd0b150285299d9b808"
     end
     on_arm do
-      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.7/topo_Linux_arm64.tar.gz"
-      sha256 "9d4a0a4a60453e7a573cf974fff27c014be2cafde387f28d3dc0eb021d3c8dc5"
+      url "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.8/topo_Linux_arm64.tar.gz"
+      sha256 "f80a00b81d3ad5084e87b6319d5548ffe4c0fe124bfcd51269d37a5bd808f459"
     end
   end
 
