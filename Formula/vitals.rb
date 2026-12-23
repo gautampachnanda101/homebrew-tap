@@ -1,33 +1,33 @@
 # typed: false
 # frozen_string_literal: true
 
-# Template — the release workflow substitutes 0.12.0, https://github.com/gautampachnanda101/vitals/releases/download/v0.12.0 and the
+# Template — the release workflow substitutes 0.12.1, https://github.com/gautampachnanda101/vitals/releases/download/v0.12.1 and the
 # __SHA_*__ placeholders and commits the result to Formula/vitals.rb in the tap.
 class Vitals < Formula
   desc "Local-first system diagnostics: names your bottleneck and the fix"
   homepage "https://github.com/gautampachnanda101/vitals"
-  version "0.12.0"
+  version "0.12.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.0/vitals_Darwin_x86_64.tar.gz"
-      sha256 "76a8260fe7b163d0f5831531543432ff3997066b3cd3e78b40d690ac6be76d7f"
+      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.1/vitals_Darwin_x86_64.tar.gz"
+      sha256 "0b30a00cbfd9550cc5a37d632b65f9d4270a74ccc1dc948ac40bbdf44b8c2242"
     end
     on_arm do
-      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.0/vitals_Darwin_arm64.tar.gz"
-      sha256 "4ee13562d580ddc240bf71cd4101cc14d16e5c3d16b4ec50e77ed9affb89e5bd"
+      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.1/vitals_Darwin_arm64.tar.gz"
+      sha256 "9bcc02d1dcf7a1a7566674a46ea0b7beaa15f96bcb111f7a83165dacb0340461"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.0/vitals_Linux_x86_64.tar.gz"
-      sha256 "d79b9f4ab82cf79ca480f6e268645a0c0f4a0eef94131e1f70b2e9b6ed819521"
+      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.1/vitals_Linux_x86_64.tar.gz"
+      sha256 "8bf65db0a1d101072e85835604fb057f43ba3ef899e5fb8c9df3e4fda7f62450"
     end
     on_arm do
-      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.0/vitals_Linux_arm64.tar.gz"
-      sha256 "63ea1c4c8e32a30d0afb50e6a4aa8ddfcf04a94c2bd81b191c127cdcd1a38ebd"
+      url "https://github.com/gautampachnanda101/vitals/releases/download/v0.12.1/vitals_Linux_arm64.tar.gz"
+      sha256 "f7d5b3ebdf7dcd28e51fab88a53a4d1e0d435b39fd1efbbdae2d3f8635d10776"
     end
   end
 
